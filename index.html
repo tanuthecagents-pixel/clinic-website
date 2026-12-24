@@ -4,90 +4,171 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ডাঃ শুভাংশু দত্ত | হার্ট স্পেশালিস্ট, চন্দননগর</title>
-<meta name="description" content="চন্দননগরে হার্ট স্পেশালিস্ট ডাঃ শুভাংশু দত্ত। কনসালটেশন, রিপোর্ট দেখা ও পরামর্শ।">
 <style>
-:root{--blue:#0a3d7a;--light:#1e88e5;--red:#e53935;--bg:#f5f9ff;--text:#1c2a3a}
+:root{--navy:#071e3d;--blue:#1565c0;--sky:#42a5f5;--red:#ef2f4a;--green:#25d366;--bg:#f3f8ff;--text:#1b2a3d}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Segoe UI',Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
-nav{position:sticky;top:0;z-index:10;background:#fffffff2;backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 5%;box-shadow:0 2px 12px #0001}
-nav b{color:var(--blue);font-size:20px}
-nav a{color:var(--text);text-decoration:none;margin-left:18px;font-size:15px}
-.hero{background:linear-gradient(135deg,#0a3d7a,#1e88e5);color:#fff;text-align:center;padding:90px 6% 100px}
-.hero h1{font-size:clamp(30px,6vw,54px);margin-bottom:10px}
-.hero p{font-size:19px;opacity:.92;max-width:620px;margin:0 auto 28px}
-.btn{display:inline-block;padding:14px 30px;border-radius:50px;text-decoration:none;font-weight:600;margin:6px;transition:.25s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0004}
-.b1{background:var(--red);color:#fff}
-.b2{background:#fff;color:var(--blue)}
+body{font-family:'Segoe UI','Noto Sans Bengali',Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:#ffffffee;backdrop-filter:blur(10px);box-shadow:0 2px 14px #0001}
+nav b{color:var(--navy);font-size:19px}
+nav a{color:var(--text);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--red)}
+.hero{position:relative;background:linear-gradient(135deg,#071e3d,#1565c0 60%,#42a5f5);color:#fff;text-align:center;padding:80px 6% 110px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:#ffffff14;animation:float 8s ease-in-out infinite}
+.hero::before{width:320px;height:320px;top:-100px;left:-80px}
+.hero::after{width:240px;height:240px;bottom:-80px;right:-60px;animation-delay:2s}
+@keyframes float{50%{transform:translateY(30px) scale(1.08)}}
+.heart{font-size:70px;display:inline-block;animation:beat 1.2s infinite;filter:drop-shadow(0 0 18px #ef2f4a)}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}
+.ecg{width:100%;max-width:520px;height:60px;margin:6px auto 14px;display:block}
+.ecg path{fill:none;stroke:#ff8a9b;stroke-width:3;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 3s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1{font-size:clamp(30px,6vw,52px);position:relative;animation:up 1s both}
+.hero p{font-size:19px;max-width:640px;margin:12px auto 28px;opacity:.93;position:relative;animation:up 1s .2s both}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.btn{display:inline-block;padding:14px 30px;border-radius:50px;text-decoration:none;font-weight:700;margin:6px;border:0;font-size:16px;cursor:pointer;transition:.25s;position:relative}
+.btn:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0005}
+.b-red{background:var(--red);color:#fff}
+.b-green{background:var(--green);color:#fff}
+.b-white{background:#fff;color:var(--navy)}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px;position:relative}
+.badges span{background:#ffffff22;border:1px solid #ffffff44;padding:8px 16px;border-radius:30px;font-size:14px;animation:up 1s .5s both}
 section{padding:70px 6%;max-width:1100px;margin:auto}
-h2{text-align:center;color:var(--blue);font-size:32px;margin-bottom:8px}
-.sub{text-align:center;color:#667;margin-bottom:40px}
+h2{text-align:center;color:var(--navy);font-size:32px}
+h2::after{content:"";display:block;width:70px;height:4px;background:var(--red);border-radius:4px;margin:10px auto 8px}
+.sub{text-align:center;color:#5b6b7e;margin-bottom:38px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-.card{background:#fff;padding:30px 24px;border-radius:18px;box-shadow:0 6px 24px #0a3d7a14;text-align:center;transition:.3s}
-.card:hover{transform:translateY(-8px);box-shadow:0 14px 34px #0a3d7a28}
-.icon{font-size:42px;margin-bottom:12px}
-.card h3{color:var(--blue);margin-bottom:8px}
-.about{background:#fff;border-radius:22px;padding:40px;box-shadow:0 6px 24px #0a3d7a14;text-align:center}
-.steps .card span{display:inline-block;width:44px;height:44px;line-height:44px;border-radius:50%;background:var(--light);color:#fff;font-weight:700;margin-bottom:10px}
-.contact{background:var(--blue);color:#fff;border-radius:22px;padding:44px 24px;text-align:center}
-.contact h2{color:#fff}
-.contact p{margin:8px 0}
-footer{text-align:center;padding:26px;color:#667;font-size:14px}
-.float{position:fixed;right:18px;bottom:18px;z-index:20;background:var(--red);color:#fff;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 8px 22px #e5393988;animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 #e5393999}70%{box-shadow:0 0 0 18px #e5393900}100%{box-shadow:0 0 0 0 #e5393900}}
-@media(max-width:640px){nav a{display:none}.hero{padding:60px 6%}}
+.card{background:#fff;border-radius:20px;padding:30px 24px;text-align:center;box-shadow:0 8px 26px #1565c01a;transition:.35s}
+.card:hover{transform:translateY(-10px);box-shadow:0 18px 40px #1565c033}
+.icon{font-size:44px;display:inline-block;margin-bottom:10px;transition:.4s}
+.card:hover .icon{transform:scale(1.25) rotate(-8deg)}
+.card h3{color:var(--blue);margin-bottom:6px}
+.reveal{opacity:0;transform:translateY(40px);transition:.8s}
+.reveal.show{opacity:1;transform:none}
+.num{width:48px;height:48px;line-height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;font-weight:700;font-size:20px;display:inline-block;margin-bottom:10px}
+.wa-box{background:linear-gradient(135deg,#0b8f4a,#25d366);color:#fff;border-radius:24px;padding:36px 24px;text-align:center}
+.wa-box h2{color:#fff}.wa-box h2::after{background:#fff}
+.form{background:#fff;border-radius:24px;padding:30px;box-shadow:0 10px 34px #1565c026;max-width:560px;margin:auto}
+.form label{display:block;font-weight:600;margin:14px 0 6px}
+.form input,.form select{width:100%;padding:13px;border:2px solid #dbe6f5;border-radius:12px;font-size:16px;transition:.2s}
+.form input:focus,.form select:focus{outline:0;border-color:var(--sky);box-shadow:0 0 0 4px #42a5f533}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.slot{padding:12px 4px;text-align:center;border:2px solid #dbe6f5;border-radius:12px;cursor:pointer;transition:.2s;font-size:14px}
+.slot:hover{border-color:var(--sky)}
+.slot.on{background:var(--blue);color:#fff;border-color:var(--blue);transform:scale(1.05)}
+.form .btn{width:100%;margin:22px 0 0}
+.addr{background:var(--navy);color:#fff;border-radius:24px;padding:44px 24px;text-align:center}
+.addr h2{color:#fff}.addr p{margin:8px 0}
+footer{text-align:center;padding:28px;color:#667;font-size:14px}
+.fab{position:fixed;right:18px;z-index:60;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;color:#fff}
+.fab.call{bottom:90px;background:var(--red);animation:ring 2s infinite}
+.fab.wa{bottom:20px;background:var(--green);animation:ring2 2s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 #ef2f4a99}70%{box-shadow:0 0 0 18px #ef2f4a00}100%{box-shadow:0 0 0 0 #ef2f4a00}}
+@keyframes ring2{0%{box-shadow:0 0 0 0 #25d36699}70%{box-shadow:0 0 0 18px #25d36600}100%{box-shadow:0 0 0 0 #25d36600}}
+@media(max-width:640px){nav a{display:none}.slots{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<nav><b>❤️ ডাঃ শুভাংশু দত্ত</b><div><a href="#about">পরিচিতি</a><a href="#services">সেবা</a><a href="#steps">কীভাবে</a><a href="#contact">যোগাযোগ</a></div></nav>
+
+<nav><b>❤️ ডাঃ শুভাংশু দত্ত</b><div><a href="#services">সেবা</a><a href="#steps">ধাপ</a><a href="#book">অ্যাপয়েন্টমেন্ট</a><a href="#contact">ঠিকানা</a></div></nav>
 
 <div class="hero">
+<div class="heart">❤️</div>
+<svg class="ecg" viewBox="0 0 520 60"><path d="M0 30 H150 L170 30 L185 6 L205 54 L222 30 H330 L345 30 L360 10 L378 50 L394 30 H520"/></svg>
 <h1>আপনার হৃদয়ের যত্নে<br>বিশ্বস্ত বিশেষজ্ঞ</h1>
-<p>ডাঃ শুভাংশু দত্ত, হার্ট স্পেশালিস্ট। সঠিক পরামর্শ, যত্নসহকারে রিপোর্ট বিশ্লেষণ, চন্দননগরে।</p>
-<a class="btn b1" href="tel:+918777566621">📞 এখনই কল করুন</a>
-<a class="btn b2" href="https://wa.me/918777566621?text=আমি অ্যাপয়েন্টমেন্ট নিতে চাই">💬 অ্যাপয়েন্টমেন্ট</a>
+<p>ডাঃ শুভাংশু দত্ত, হার্ট স্পেশালিস্ট। মনোযোগ দিয়ে দেখা, রিপোর্টের সহজ ব্যাখ্যা আর সঠিক পরামর্শ, চন্দননগরে।</p>
+<a class="btn b-red" href="tel:+918777566621">📞 এখনই কল করুন</a>
+<a class="btn b-green" href="#book">📅 অ্যাপয়েন্টমেন্ট নিন</a>
+<div class="badges"><span>🩺 বিশেষজ্ঞ পরামর্শ</span><span>📋 রিপোর্ট বিশ্লেষণ</span><span>💬 ২৪ ঘণ্টা হোয়াটসঅ্যাপ মেসেজ</span></div>
 </div>
-
-<section id="about">
-<div class="about">
-<h2>আমাদের সম্পর্কে</h2>
-<p class="sub">রোগীর ভরসাই আমাদের শক্তি</p>
-<p>ডাঃ শুভাংশু দত্ত একজন হার্ট স্পেশালিস্ট। হৃদরোগ সংক্রান্ত যেকোনো সমস্যায় মনোযোগ দিয়ে দেখা, সহজ ভাষায় বুঝিয়ে বলা এবং সঠিক পরামর্শ দেওয়াই তাঁর লক্ষ্য।</p>
-</div>
-</section>
 
 <section id="services">
-<h2>আমাদের সেবা</h2>
-<p class="sub">হৃদরোগ সংক্রান্ত সব ধরনের পরামর্শ এক জায়গায়</p>
+<h2 class="reveal">আমাদের সেবা</h2>
+<p class="sub reveal">হৃদরোগ সংক্রান্ত সব পরামর্শ এক জায়গায়</p>
 <div class="grid">
-<div class="card"><div class="icon">🩺</div><h3>বিশেষজ্ঞ ডাক্তার দেখানো</h3><p>অভিজ্ঞ হার্ট স্পেশালিস্টের সঙ্গে সরাসরি দেখা ও পরীক্ষা।</p></div>
-<div class="card"><div class="icon">📋</div><h3>রিপোর্ট দেখা</h3><p>আপনার ইসিজি, ইকো ও অন্যান্য রিপোর্ট যত্ন করে দেখে বুঝিয়ে বলা হয়।</p></div>
-<div class="card"><div class="icon">💬</div><h3>কনসালটেন্সি</h3><p>হৃদয় সুস্থ রাখার জন্য খাওয়াদাওয়া ও জীবনযাত্রার সঠিক পরামর্শ।</p></div>
+<div class="card reveal"><div class="icon">🩺</div><h3>বিশেষজ্ঞ ডাক্তার দেখানো</h3><p>হার্ট স্পেশালিস্টের সঙ্গে সরাসরি দেখা ও পরীক্ষা।</p></div>
+<div class="card reveal"><div class="icon">📋</div><h3>রিপোর্ট দেখা</h3><p>ইসিজি, ইকো সহ আপনার সব রিপোর্ট যত্ন করে দেখে বুঝিয়ে বলা হয়।</p></div>
+<div class="card reveal"><div class="icon">💬</div><h3>কনসালটেন্সি</h3><p>হৃদয় সুস্থ রাখার জন্য খাওয়াদাওয়া ও জীবনযাত্রার সঠিক পরামর্শ।</p></div>
 </div>
 </section>
 
-<section id="steps" class="steps">
-<h2>অ্যাপয়েন্টমেন্ট কীভাবে নেবেন</h2>
-<p class="sub">মাত্র তিনটি সহজ ধাপ</p>
+<section id="steps">
+<h2 class="reveal">অ্যাপয়েন্টমেন্ট নেওয়া খুব সহজ</h2>
+<p class="sub reveal">মাত্র চারটি ধাপ</p>
 <div class="grid">
-<div class="card"><span>১</span><h3>কল বা মেসেজ করুন</h3><p>ফোন বা হোয়াটসঅ্যাপে যোগাযোগ করুন।</p></div>
-<div class="card"><span>২</span><h3>সময় জেনে নিন</h3><p>আপনার সুবিধামতো সময় ঠিক করুন।</p></div>
-<div class="card"><span>৩</span><h3>চেম্বারে আসুন</h3><p>রিপোর্ট সঙ্গে নিয়ে আসুন।</p></div>
+<div class="card reveal"><span class="num">1</span><h3>তারিখ ও সময় বাছুন</h3><p>নিচের ফর্ম থেকে সুবিধামতো সময় ঠিক করুন।</p></div>
+<div class="card reveal"><span class="num">2</span><h3>হোয়াটসঅ্যাপে পাঠান</h3><p>এক ক্লিকে মেসেজ তৈরি হয়ে যাবে।</p></div>
+<div class="card reveal"><span class="num">3</span><h3>নিশ্চিতকরণ পান</h3><p>আমাদের কাছ থেকে উত্তর পাবেন।</p></div>
+<div class="card reveal"><span class="num">4</span><h3>চেম্বারে আসুন</h3><p>রিপোর্ট সঙ্গে নিয়ে আসুন।</p></div>
+</div>
+</section>
+
+<section>
+<div class="wa-box reveal">
+<h2>২৪ ঘণ্টা হোয়াটসঅ্যাপ সুবিধা</h2>
+<p style="margin:12px 0 18px">যেকোনো সময় মেসেজ পাঠান। প্রশ্ন, রিপোর্ট বা অ্যাপয়েন্টমেন্ট, সবকিছুর উত্তর পাবেন।</p>
+<a class="btn b-white" href="https://wa.me/918777566621?text=নমস্কার ডাক্তারবাবু, আমি একটি বিষয়ে জানতে চাই।">💬 হোয়াটসঅ্যাপে মেসেজ করুন</a>
+</div>
+</section>
+
+<section id="book">
+<h2 class="reveal">অ্যাপয়েন্টমেন্ট বুক করুন</h2>
+<p class="sub reveal">নাম, তারিখ আর সময় বাছুন, বাকিটা আমরা দেখব</p>
+<div class="form reveal">
+<label>আপনার নাম</label>
+<input id="nm" placeholder="যেমন: রামেশ্বর ঘোষ">
+<label>রোগীর বয়স</label>
+<input id="age" type="number" placeholder="বয়স">
+<label>তারিখ</label>
+<input id="dt" type="date">
+<label>পছন্দের সময়</label>
+<div class="slots" id="slots">
+<div class="slot">🌅 সকাল</div><div class="slot">☀️ দুপুর</div><div class="slot">🌇 বিকেল</div>
+<div class="slot">🌙 সন্ধ্যা</div><div class="slot">🤷 যেকোনো সময়</div>
+</div>
+<label>সমস্যা (ঐচ্ছিক)</label>
+<input id="pb" placeholder="সংক্ষেপে লিখুন">
+<button class="btn b-green" onclick="send()">💬 হোয়াটসঅ্যাপে অ্যাপয়েন্টমেন্ট পাঠান</button>
 </div>
 </section>
 
 <section id="contact">
-<div class="contact">
-<h2>যোগাযোগ</h2>
+<div class="addr reveal">
+<h2>চেম্বারের ঠিকানা</h2>
 <p>📍 নিচুতলা, চন্দননগর, হুগলি, ৭১২১৩০, পশ্চিমবঙ্গ</p>
 <p>📞 8777566621</p>
-<a class="btn b1" href="tel:+918777566621">কল করুন</a>
-<a class="btn b2" href="https://maps.google.com/?q=Nichutala+Chandannagar+Hooghly+712130">📍 ম্যাপে দেখুন</a>
+<a class="btn b-red" href="tel:+918777566621">কল করুন</a>
+<a class="btn b-white" target="_blank" href="https://maps.google.com/?q=Nichutala+Chandannagar+Hooghly+712130">🗺️ ম্যাপে দেখুন</a>
 </div>
 </section>
 
 <footer>© ডাঃ শুভাংশু দত্ত। সর্বস্বত্ব সংরক্ষিত।</footer>
-<a class="float" href="tel:+918777566621">📞</a>
+
+<a class="fab call" href="tel:+918777566621">📞</a>
+<a class="fab wa" href="https://wa.me/918777566621">💬</a>
+
+<script>
+var slot="";
+document.querySelectorAll('.slot').forEach(function(s){
+ s.onclick=function(){
+  document.querySelectorAll('.slot').forEach(function(x){x.classList.remove('on')});
+  s.classList.add('on'); slot=s.textContent;
+ };
+});
+document.getElementById('dt').min=new Date().toISOString().split('T')[0];
+function send(){
+ var n=document.getElementById('nm').value.trim(),
+     a=document.getElementById('age').value,
+     d=document.getElementById('dt').value,
+     p=document.getElementById('pb').value.trim();
+ if(!n||!d||!slot){alert('অনুগ্রহ করে নাম, তারিখ ও সময় বাছুন।');return;}
+ var m='নমস্কার ডাক্তারবাবু, আমি অ্যাপয়েন্টমেন্ট নিতে চাই।%0Aনাম: '+n+'%0Aবয়স: '+a+'%0Aতারিখ: '+d+'%0Aসময়: '+slot+'%0Aসমস্যা: '+p;
+ window.open('https://wa.me/918777566621?text='+m,'_blank');
+}
+var io=new IntersectionObserver(function(es){
+ es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show')}});
+},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
 </body>
 </html>
