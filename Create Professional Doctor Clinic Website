@@ -1,0 +1,91 @@
+index.html <title>
+    Dr Shubhanshu Datta — Clinic
+ </title>
+ <style>
+    :root {
+      --primary: #2B6FF; --accent: #1A73E8; --text: #0F172A;
+      --muted: #475569;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E5E7EB;
+      --radius: 16px;
+      --radius-lg: 24px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 48px 0 24px; }
+    h1 { margin: 0 0 8px; font-size: clamp(32px, 6vw, 44px); }
+    .subtitle { margin: 0; color: var(--muted); font-size: 18px; }
+    .grid { display: grid; gap: 20px; }
+    @media (min-width: 768px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; }
+    .btn { display: inline-block; padding: 12px 16px; border-radius: var(--radius); background: var(--primary); color: white; font-weight: 600; }
+    .btn:hover { filter: brightness(0.95); }
+    footer { padding: 40px 0; color: var(--muted); font-size: 14px; }
+ </style>
+</head>
+<body>
+ <header>
+    <div class="container">
+      <h1>Dr Shubhanshu Datta</h1>
+      <p class="subtitle">Premium Family Clinic • General Medicine</p>
+      <div class="grid" style="margin-top:20px;">
+        <a class="btn" href="tel:+918777576621">
+          Call Clinic </a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Nichutala,+Chandannagar,+
+
+::chatgpt-content-reference{index="1" source_message_id="cab3d0a4-105c-578d-b899-87a00827c8dd"}
+
+Hooghly,+712130">
+          View on Google Maps
+        </a>
+      </div>
+    </div>
+  </header>
+ <main>
+    <div class="container">
+      <section class="grid" style="margin-top:16px;">
+        <div class="card">
+          <h2>About Doctor</h2>
+          <p>
+            Dr Shubhanshu Datta is committed to providing caring and professional healthcare for families in the community.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Our Services</h2>
+          <ul>
+            <li>General consultation</li>
+            <li>Diabetes & hypertension care</li>
+            <li>Heart health assessment</li>
+            <li>Preventive checkups</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Contact</h2>
+          <p>Nichutala, Chandannagar, Hooghly 712130</p>
+          <p>Phone: <a href="tel:+91877757576621">+91 8777576621</a>
+          </p>
+          <p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Nichutala,+Chandannagar+Hooghly,+712130">
+              View on Google Maps
+            </a>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      © 2026 Dr Shubhanshu Datta Clinic. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
